@@ -1,0 +1,9 @@
+{
+  "n_generated": 1000,
+  "n_valid": 898,
+  "n_unique": 809,
+  "n_novel": 525,
+  "validity": 0.898,
+  "uniqueness": 0.9009,
+  "novelty": 0.6489
+}

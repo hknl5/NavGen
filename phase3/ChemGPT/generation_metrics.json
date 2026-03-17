@@ -1,0 +1,10 @@
+{
+  "base_model": "ncfrey/ChemGPT-19M",
+  "n_generated": 1000,
+  "n_valid": 459,
+  "n_unique": 422,
+  "n_novel": 422,
+  "validity": 0.459,
+  "uniqueness": 0.9194,
+  "novelty": 1.0
+}
